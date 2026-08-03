@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PromiseGraph</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <span class="eyebrow">MEMORY MEETS MOTION</span>
+      <h1>PromiseGraph</h1>
+      <p>Turn commitments into living contracts that react when circumstances change.</p>
+    </header>
+
+    <section class="panel input-panel">
+      <label for="commitment">Original commitment</label>
+      <textarea id="commitment">Sunny promised Ali a fully integrated working repository by 10 PM.</textarea>
+
+      <label for="event">New event</label>
+      <textarea id="event">The FalkorDB credentials have not arrived.</textarea>
+
+      <button id="analyze">Analyze impact</button>
+    </section>
+
+    <section id="results" class="results hidden">
+      <div class="panel">
+        <div class="section-heading">
+          <h2>Commitment health</h2>
+          <span class="risk">AT RISK</span>
+        </div>
+        <div id="facts" class="facts"></div>
+      </div>
+
+      <div class="panel">
+        <h2>Commitment Diff</h2>
+        <div class="diff">
+          <p class="removed">− <span id="oldPromise"></span></p>
+          <p class="added">+ Deliver a working local demo by 10 PM</p>
+          <p class="added">+ Complete the cloud integration when credentials arrive</p>
+        </div>
+        <p><strong>Reason:</strong> <span id="reason"></span></p>
+      </div>
+
+      <div class="panel">
+        <h2>Impact graph</h2>
+        <div class="graph">
+          <span>Sunny</span><b>promised</b><span>Repository</span><b>depends on</b><span>Credentials</span><b>threatened by</b><span>Delay</span>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Agent execution</h2>
+        <ul class="timeline">
+          <li><strong>LaserData</strong> received the change <em>Demo adapter</em></li>
+          <li><strong>FalkorDB</strong> found the related commitment <em>Demo adapter</em></li>
+          <li><strong>Linkup</strong> checked supporting evidence <em>Demo adapter</em></li>
+          <li><strong>RocketRide</strong> ran the impact workflow <em>Demo adapter</em></li>
+          <li><strong>Guild.ai</strong> recorded the evaluation <em>Demo adapter</em></li>
+          <li><strong>Snyk</strong> security scan <em>Run before submission</em></li>
+          <li><strong>Nebius</strong> reasoning model <em>Connect with API key</em></li>
+        </ul>
+      </div>
+
+      <div class="panel action-card">
+        <h2>Recommended action</h2>
+        <p>Ship the local demo on time, preserve the FalkorDB adapter, and tell Ali exactly what remains blocked.</p>
+        <button id="copy">Copy update for Ali</button>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
